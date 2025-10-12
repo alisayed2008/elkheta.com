@@ -1,0 +1,14 @@
+{
+  "total_files_processed": 77,
+  "total_files_in_prepared": 77,
+  "by_category": {
+    "other": 4,
+    "html": 12,
+    "css": 8,
+    "js": 4,
+    "images": 37,
+    "fonts": 12
+  },
+  "files_fixed": 3,
+  "manifest_entries": 77
+}
